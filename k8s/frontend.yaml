@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: medflow-frontend
+  namespace: medflow
+  labels:
+    app: medflow-frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: medflow-frontend
+  template:
+    metadata:
+      labels:
+        app: medflow-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: medflow-frontend:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 80
+        resources:
+          limits:
+            cpu: "300m"
+            memory: "256Mi"
+          requests:
+            cpu: "100m"
+            memory: "128Mi"
+        securityContext:
+          allowPrivilegeEscalation: false
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: medflow-frontend-svc
+  namespace: medflow
+spec:
+  selector:
+    app: medflow-frontend
+  ports:
+  - protocol: TCP
+    port: 80
+    targetPort: 80
+  type: ClusterIP

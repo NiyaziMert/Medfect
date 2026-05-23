@@ -1,0 +1,34 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: medflow-ingress
+  namespace: medflow
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/use-regex: "true"
+    # HIPAA transmission encryption annotation (enforcing tls)
+    nginx.ingress.kubernetes.io/force-ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+  - host: medflow.local
+    http:
+      paths:
+      - path: /api/.*
+        pathType: ImplementationSpecific
+        backend:
+          service:
+            name: medflow-backend-svc
+            port:
+              number: 8080
+      - path: /.*
+        pathType: ImplementationSpecific
+        backend:
+          service:
+            name: medflow-frontend-svc
+            port:
+              number: 80
+  tls:
+  - hosts:
+    - medflow.local
+    secretName: medflow-tls-secret

@@ -1,0 +1,2978 @@
+[
+  {
+    "rxcui": "1191",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "68646299",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs can cause severe mucosal damage, exacerbating ulcers and leading to severe gastrointestinal bleeding."
+  },
+  {
+    "rxcui": "11289",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "1114195",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "1364432",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "1000484",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "97419992",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "12731044",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "81652746",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "35171847",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "70646430",
+    "condition": "Peptic Ulcer",
+    "risk_level": "Contraindicated",
+    "description": "Anticoagulants dramatically increase the risk of fatal upper gastrointestinal hemorrhage."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Peptic Ulcer",
+    "risk_level": "High Risk",
+    "description": "Corticosteroids increase GI ulceration risk."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "GERD",
+    "risk_level": "High Risk",
+    "description": "NSAIDs irritate the gastric mucosa and can exacerbate reflux symptoms."
+  },
+  {
+    "rxcui": "77355",
+    "condition": "GERD",
+    "risk_level": "Contraindicated",
+    "description": "Oral bisphosphonates can cause severe esophageal irritation and ulceration."
+  },
+  {
+    "rxcui": "1602",
+    "condition": "GERD",
+    "risk_level": "Contraindicated",
+    "description": "Oral bisphosphonates can cause severe esophageal irritation and ulceration."
+  },
+  {
+    "rxcui": "20403030",
+    "condition": "GERD",
+    "risk_level": "Contraindicated",
+    "description": "Oral bisphosphonates can cause severe esophageal irritation and ulceration."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Chronic Gastritis",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs cause direct mucosal damage and inhibit protective prostaglandins."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Ulcerative Colitis",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Crohn's Disease",
+    "risk_level": "High Risk",
+    "description": "Can precipitate inflammatory bowel disease flares."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "68646299",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "NSAIDs reduce renal blood flow and precipitate acute renal failure."
+  },
+  {
+    "rxcui": "6809",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "Metformin accumulates in renal failure, leading to a high risk of fatal lactic acidosis."
+  },
+  {
+    "rxcui": "9997",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "Potassium-sparing diuretics cause rapid, life-threatening hyperkalemia in severe renal impairment."
+  },
+  {
+    "rxcui": "205253",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "Potassium-sparing diuretics cause rapid, life-threatening hyperkalemia in severe renal impairment."
+  },
+  {
+    "rxcui": "6851",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "Reduced clearance leads to severe systemic toxicity."
+  },
+  {
+    "rxcui": "1250",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "Reduced clearance leads to severe systemic toxicity."
+  },
+  {
+    "rxcui": "98714296",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "Contraindicated",
+    "description": "Reduced clearance leads to severe systemic toxicity."
+  },
+  {
+    "rxcui": "35296",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "52243",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "83515",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "79633",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "3827",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "205252",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "1998",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "54552",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "69749",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "ACE inhibitors and ARBs can cause acute declines in GFR and hyperkalemia."
+  },
+  {
+    "rxcui": "3407",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "Narrow therapeutic index; toxicity risk heavily increased."
+  },
+  {
+    "rxcui": "48839577",
+    "condition": "Chronic Renal Failure",
+    "risk_level": "High Risk",
+    "description": "Narrow therapeutic index; toxicity risk heavily increased."
+  },
+  {
+    "rxcui": "19494587",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Can cause metabolic acidosis and increase the risk of kidney stone formation."
+  },
+  {
+    "rxcui": "17767",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "187832",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "3443",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "11170",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "329241",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "4326",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "136367",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "7417",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "37866664",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "11191812",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "79348249",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "31947546",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "23905193",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "37201813",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "83021622",
+    "condition": "Chronic Kidney Stone Disease",
+    "risk_level": "High Risk",
+    "description": "Excessive calcium supplementation can exacerbate nephrolithiasis."
+  },
+  {
+    "rxcui": "83367",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatically cleared and cause severe transaminase elevations."
+  },
+  {
+    "rxcui": "301542",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatically cleared and cause severe transaminase elevations."
+  },
+  {
+    "rxcui": "36567",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatically cleared and cause severe transaminase elevations."
+  },
+  {
+    "rxcui": "41127",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatically cleared and cause severe transaminase elevations."
+  },
+  {
+    "rxcui": "11119",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Known for significant hepatotoxicity; can precipitate acute liver failure."
+  },
+  {
+    "rxcui": "703",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Known for significant hepatotoxicity; can precipitate acute liver failure."
+  },
+  {
+    "rxcui": "6851",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "Contraindicated",
+    "description": "Known for significant hepatotoxicity; can precipitate acute liver failure."
+  },
+  {
+    "rxcui": "120",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "High Risk",
+    "description": "Standard doses may cause severe hepatotoxicity in liver failure."
+  },
+  {
+    "rxcui": "23456",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "High Risk",
+    "description": "Standard doses may cause severe hepatotoxicity in liver failure."
+  },
+  {
+    "rxcui": "329239",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "High Risk",
+    "description": "Standard doses may cause severe hepatotoxicity in liver failure."
+  },
+  {
+    "rxcui": "75160611",
+    "condition": "Chronic Hepatic Failure",
+    "risk_level": "High Risk",
+    "description": "Standard doses may cause severe hepatotoxicity in liver failure."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Increases risk of variceal bleeding and impairs renal function in cirrhotics (hepatorenal syndrome)."
+  },
+  {
+    "rxcui": "83367",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatotoxic and contraindicated in decompensated cirrhosis."
+  },
+  {
+    "rxcui": "301542",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatotoxic and contraindicated in decompensated cirrhosis."
+  },
+  {
+    "rxcui": "36567",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatotoxic and contraindicated in decompensated cirrhosis."
+  },
+  {
+    "rxcui": "41127",
+    "condition": "Cirrhosis",
+    "risk_level": "Contraindicated",
+    "description": "Statins are hepatotoxic and contraindicated in decompensated cirrhosis."
+  },
+  {
+    "rxcui": "11119",
+    "condition": "Fatty Liver Disease (NASH/NAFLD)",
+    "risk_level": "High Risk",
+    "description": "Can accelerate steatohepatitis and fibrosis."
+  },
+  {
+    "rxcui": "703",
+    "condition": "Fatty Liver Disease (NASH/NAFLD)",
+    "risk_level": "High Risk",
+    "description": "Can accelerate steatohepatitis and fibrosis."
+  },
+  {
+    "rxcui": "6851",
+    "condition": "Fatty Liver Disease (NASH/NAFLD)",
+    "risk_level": "High Risk",
+    "description": "Can accelerate steatohepatitis and fibrosis."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "NSAIDs cause fluid retention and antagonize antihypertensive medications."
+  },
+  {
+    "rxcui": "120",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "13598227",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "14489629",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "97919417",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "36056434",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "14309850",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "34490366",
+    "condition": "Essential Hypertension",
+    "risk_level": "Contraindicated",
+    "description": "Systemic decongestants directly increase blood pressure and heart rate."
+  },
+  {
+    "rxcui": "39786",
+    "condition": "Essential Hypertension",
+    "risk_level": "High Risk",
+    "description": "Can cause dose-dependent increases in blood pressure."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Causes sodium/water retention, precipitating acute decompensation."
+  },
+  {
+    "rxcui": "3443",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Non-DHP CCBs have negative inotropic effects, worsening reduced ejection fraction."
+  },
+  {
+    "rxcui": "11170",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Non-DHP CCBs have negative inotropic effects, worsening reduced ejection fraction."
+  },
+  {
+    "rxcui": "187832",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "High Risk",
+    "description": "Can cause peripheral edema and exacerbate heart failure."
+  },
+  {
+    "rxcui": "25480",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "High Risk",
+    "description": "Can cause peripheral edema and exacerbate heart failure."
+  },
+  {
+    "rxcui": "194285",
+    "condition": "Congestive Heart Failure",
+    "risk_level": "Contraindicated",
+    "description": "Thiazolidinediones cause fluid retention and precipitate heart failure."
+  },
+  {
+    "rxcui": "18631",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Can cause QT prolongation and Torsades de Pointes."
+  },
+  {
+    "rxcui": "21191",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Can cause QT prolongation and Torsades de Pointes."
+  },
+  {
+    "rxcui": "2582",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Can cause QT prolongation."
+  },
+  {
+    "rxcui": "82122",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Can cause QT prolongation."
+  },
+  {
+    "rxcui": "2551",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Can cause QT prolongation."
+  },
+  {
+    "rxcui": "139462",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Can cause QT prolongation."
+  },
+  {
+    "rxcui": "321961",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Dose-dependent QT prolongation risk."
+  },
+  {
+    "rxcui": "321988",
+    "condition": "Cardiac Arrhythmia",
+    "risk_level": "High Risk",
+    "description": "Dose-dependent QT prolongation risk."
+  },
+  {
+    "rxcui": "120",
+    "condition": "Atrial Fibrillation",
+    "risk_level": "Contraindicated",
+    "description": "Sympathomimetics can trigger rapid ventricular response and exacerbate arrhythmias."
+  },
+  {
+    "rxcui": "97919417",
+    "condition": "Atrial Fibrillation",
+    "risk_level": "Contraindicated",
+    "description": "Sympathomimetics can trigger rapid ventricular response and exacerbate arrhythmias."
+  },
+  {
+    "rxcui": "36056434",
+    "condition": "Atrial Fibrillation",
+    "risk_level": "Contraindicated",
+    "description": "Sympathomimetics can trigger rapid ventricular response and exacerbate arrhythmias."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "68646299",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "High Risk",
+    "description": "Non-aspirin NSAIDs increase the risk of myocardial infarction and stroke."
+  },
+  {
+    "rxcui": "10237",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "Contraindicated",
+    "description": "Triptans cause coronary vasospasm and are contraindicated in ischemic heart disease."
+  },
+  {
+    "rxcui": "283554",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "Contraindicated",
+    "description": "Triptans cause coronary vasospasm and are contraindicated in ischemic heart disease."
+  },
+  {
+    "rxcui": "214556",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "Contraindicated",
+    "description": "Triptans cause coronary vasospasm and are contraindicated in ischemic heart disease."
+  },
+  {
+    "rxcui": "114196",
+    "condition": "Chronic Coronary Artery Disease",
+    "risk_level": "Contraindicated",
+    "description": "Triptans cause coronary vasospasm and are contraindicated in ischemic heart disease."
+  },
+  {
+    "rxcui": "35352",
+    "condition": "Hypercholesterolemia",
+    "risk_level": "High Risk",
+    "description": "Atypical antipsychotics severely worsen lipid profiles and metabolic syndrome."
+  },
+  {
+    "rxcui": "86650",
+    "condition": "Hypercholesterolemia",
+    "risk_level": "High Risk",
+    "description": "Atypical antipsychotics severely worsen lipid profiles and metabolic syndrome."
+  },
+  {
+    "rxcui": "2593",
+    "condition": "Hypercholesterolemia",
+    "risk_level": "High Risk",
+    "description": "Atypical antipsychotics severely worsen lipid profiles and metabolic syndrome."
+  },
+  {
+    "rxcui": "6918",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "75628",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "16682",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "12843580",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "61617773",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "12397921",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "13046542",
+    "condition": "Asthma",
+    "risk_level": "Contraindicated",
+    "description": "Beta-blockers can induce severe, potentially fatal bronchospasm in asthmatics."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Asthma",
+    "risk_level": "High Risk",
+    "description": "Can trigger Aspirin-Exacerbated Respiratory Disease (AERD)."
+  },
+  {
+    "rxcui": "6918",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Non-selective and even selective beta-blockers can cause bronchoconstriction."
+  },
+  {
+    "rxcui": "16682",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Non-selective and even selective beta-blockers can cause bronchoconstriction."
+  },
+  {
+    "rxcui": "12843580",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Non-selective and even selective beta-blockers can cause bronchoconstriction."
+  },
+  {
+    "rxcui": "61617773",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Non-selective and even selective beta-blockers can cause bronchoconstriction."
+  },
+  {
+    "rxcui": "12397921",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Non-selective and even selective beta-blockers can cause bronchoconstriction."
+  },
+  {
+    "rxcui": "13046542",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Non-selective and even selective beta-blockers can cause bronchoconstriction."
+  },
+  {
+    "rxcui": "596",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "3322",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "2599",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "2598",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "14238599",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "45564288",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "58832873",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "11913996",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "12898484",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "11131575",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "10603579",
+    "condition": "COPD",
+    "risk_level": "High Risk",
+    "description": "Can cause respiratory depression and exacerbate hypercapnia."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and ketoacidosis risk."
+  },
+  {
+    "rxcui": "6918",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks the adrenergic symptoms of hypoglycemia (tachycardia, tremors)."
+  },
+  {
+    "rxcui": "16682",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks the adrenergic symptoms of hypoglycemia (tachycardia, tremors)."
+  },
+  {
+    "rxcui": "12843580",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks the adrenergic symptoms of hypoglycemia (tachycardia, tremors)."
+  },
+  {
+    "rxcui": "61617773",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks the adrenergic symptoms of hypoglycemia (tachycardia, tremors)."
+  },
+  {
+    "rxcui": "12397921",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks the adrenergic symptoms of hypoglycemia (tachycardia, tremors)."
+  },
+  {
+    "rxcui": "13046542",
+    "condition": "Type 1 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks the adrenergic symptoms of hypoglycemia (tachycardia, tremors)."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Induces severe hyperglycemia and antagonizes antidiabetic therapy."
+  },
+  {
+    "rxcui": "35352",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Associated with significant weight gain and severe insulin resistance."
+  },
+  {
+    "rxcui": "86650",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Associated with significant weight gain and severe insulin resistance."
+  },
+  {
+    "rxcui": "2593",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Associated with significant weight gain and severe insulin resistance."
+  },
+  {
+    "rxcui": "6918",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks hypoglycemia symptoms."
+  },
+  {
+    "rxcui": "12843580",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks hypoglycemia symptoms."
+  },
+  {
+    "rxcui": "61617773",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks hypoglycemia symptoms."
+  },
+  {
+    "rxcui": "13046542",
+    "condition": "Type 2 Diabetes",
+    "risk_level": "High Risk",
+    "description": "Masks hypoglycemia symptoms."
+  },
+  {
+    "rxcui": "4603",
+    "condition": "Gout",
+    "risk_level": "High Risk",
+    "description": "Diuretics decrease renal urate excretion, precipitating acute gout flares."
+  },
+  {
+    "rxcui": "205252",
+    "condition": "Gout",
+    "risk_level": "High Risk",
+    "description": "Diuretics decrease renal urate excretion, precipitating acute gout flares."
+  },
+  {
+    "rxcui": "205253",
+    "condition": "Gout",
+    "risk_level": "High Risk",
+    "description": "Diuretics decrease renal urate excretion, precipitating acute gout flares."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Gout",
+    "risk_level": "High Risk",
+    "description": "Low-dose aspirin inhibits uric acid secretion."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Osteoporosis",
+    "risk_level": "Contraindicated",
+    "description": "Long-term use causes severe bone mineral density loss (glucocorticoid-induced osteoporosis)."
+  },
+  {
+    "rxcui": "283381",
+    "condition": "Osteoporosis",
+    "risk_level": "High Risk",
+    "description": "Long-term use is associated with increased risk of hip and spine fractures."
+  },
+  {
+    "rxcui": "40254",
+    "condition": "Osteoporosis",
+    "risk_level": "High Risk",
+    "description": "Long-term use is associated with increased risk of hip and spine fractures."
+  },
+  {
+    "rxcui": "78788",
+    "condition": "Osteoporosis",
+    "risk_level": "High Risk",
+    "description": "Long-term use is associated with increased risk of hip and spine fractures."
+  },
+  {
+    "rxcui": "7646",
+    "condition": "Osteoporosis",
+    "risk_level": "High Risk",
+    "description": "Long-term use is associated with increased risk of hip and spine fractures."
+  },
+  {
+    "rxcui": "703",
+    "condition": "Hypothyroidism",
+    "risk_level": "High Risk",
+    "description": "Contains high iodine content and can exacerbate thyroid dysfunction."
+  },
+  {
+    "rxcui": "120",
+    "condition": "Graves' Disease (Hyperthyroidism)",
+    "risk_level": "Contraindicated",
+    "description": "Sympathomimetics exacerbate hyperthyroid symptoms (tachycardia, tremors, anxiety) and risk thyroid storm."
+  },
+  {
+    "rxcui": "97919417",
+    "condition": "Graves' Disease (Hyperthyroidism)",
+    "risk_level": "Contraindicated",
+    "description": "Sympathomimetics exacerbate hyperthyroid symptoms (tachycardia, tremors, anxiety) and risk thyroid storm."
+  },
+  {
+    "rxcui": "36056434",
+    "condition": "Graves' Disease (Hyperthyroidism)",
+    "risk_level": "Contraindicated",
+    "description": "Sympathomimetics exacerbate hyperthyroid symptoms (tachycardia, tremors, anxiety) and risk thyroid storm."
+  },
+  {
+    "rxcui": "10689",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "Contraindicated",
+    "description": "Significantly lowers the seizure threshold and can trigger generalized convulsions."
+  },
+  {
+    "rxcui": "42347",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "Contraindicated",
+    "description": "Significantly lowers the seizure threshold and can trigger generalized convulsions."
+  },
+  {
+    "rxcui": "13177177",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "Contraindicated",
+    "description": "Significantly lowers the seizure threshold and can trigger generalized convulsions."
+  },
+  {
+    "rxcui": "2582",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "82122",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "35352",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "86650",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "2593",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "704",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "11394815",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "21346287",
+    "condition": "Chronic Epilepsy",
+    "risk_level": "High Risk",
+    "description": "May lower seizure threshold."
+  },
+  {
+    "rxcui": "6915",
+    "condition": "Parkinson's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine antagonists severely worsen extrapyramidal symptoms and Parkinsonian rigidity."
+  },
+  {
+    "rxcui": "5140",
+    "condition": "Parkinson's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine antagonists severely worsen extrapyramidal symptoms and Parkinsonian rigidity."
+  },
+  {
+    "rxcui": "24097245",
+    "condition": "Multiple Sclerosis (MS)",
+    "risk_level": "High Risk",
+    "description": "Use with caution if patient has concurrent severe depression (can worsen suicidal ideation)."
+  },
+  {
+    "rxcui": "34225696",
+    "condition": "Multiple Sclerosis (MS)",
+    "risk_level": "High Risk",
+    "description": "Use with caution if patient has concurrent severe depression (can worsen suicidal ideation)."
+  },
+  {
+    "rxcui": "98044221",
+    "condition": "Multiple Sclerosis (MS)",
+    "risk_level": "High Risk",
+    "description": "Use with caution if patient has concurrent severe depression (can worsen suicidal ideation)."
+  },
+  {
+    "rxcui": "1609",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "704",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "274766",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "14508986",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "47286298",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "11394815",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "21346287",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "29789208",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "96627182",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "81748075",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics severely worsen cognitive impairment and memory in dementia patients."
+  },
+  {
+    "rxcui": "596",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "3322",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "2599",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "2598",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "14238599",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "45564288",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "37717301",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "58832873",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "11913996",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "12898484",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "11131575",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "10603579",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "14624168",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "10160463",
+    "condition": "Alzheimer's Disease",
+    "risk_level": "High Risk",
+    "description": "Causes paradoxical agitation, confusion, and increases fall risk."
+  },
+  {
+    "rxcui": "1609",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "704",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "274766",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "14508986",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "47286298",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "11394815",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "21346287",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "29789208",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "96627182",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "81748075",
+    "condition": "Vascular Dementia",
+    "risk_level": "Contraindicated",
+    "description": "Worsens cognitive impairment."
+  },
+  {
+    "rxcui": "35352",
+    "condition": "Vascular Dementia",
+    "risk_level": "High Risk",
+    "description": "Atypical antipsychotics carry a black box warning for increased mortality in elderly patients with dementia-related psychosis."
+  },
+  {
+    "rxcui": "86650",
+    "condition": "Vascular Dementia",
+    "risk_level": "High Risk",
+    "description": "Atypical antipsychotics carry a black box warning for increased mortality in elderly patients with dementia-related psychosis."
+  },
+  {
+    "rxcui": "24097245",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can precipitate severe depressive episodes and suicidal ideation."
+  },
+  {
+    "rxcui": "34225696",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can precipitate severe depressive episodes and suicidal ideation."
+  },
+  {
+    "rxcui": "6064",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Linked to mood changes, depression, and suicidal ideation."
+  },
+  {
+    "rxcui": "11732917",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Linked to mood changes, depression, and suicidal ideation."
+  },
+  {
+    "rxcui": "32157081",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Linked to mood changes, depression, and suicidal ideation."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Major Depressive Disorder",
+    "risk_level": "High Risk",
+    "description": "Can induce severe mood swings and depressive episodes."
+  },
+  {
+    "rxcui": "32937",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "36437",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "321961",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "4493",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "321988",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "42355",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "13134818",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "47150413",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Antidepressants without mood stabilizers can precipitate a manic episode (manic switch)."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Bipolar Disorder",
+    "risk_level": "High Risk",
+    "description": "Can trigger severe manic or hypomanic episodes."
+  },
+  {
+    "rxcui": "339330",
+    "condition": "Schizophrenia",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine agonists can severely exacerbate psychotic symptoms."
+  },
+  {
+    "rxcui": "205254",
+    "condition": "Schizophrenia",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine agonists can severely exacerbate psychotic symptoms."
+  },
+  {
+    "rxcui": "114198",
+    "condition": "Schizophrenia",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine agonists can severely exacerbate psychotic symptoms."
+  },
+  {
+    "rxcui": "129131",
+    "condition": "Schizophrenia",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine agonists can severely exacerbate psychotic symptoms."
+  },
+  {
+    "rxcui": "284581",
+    "condition": "Schizophrenia",
+    "risk_level": "Contraindicated",
+    "description": "Dopamine agonists can severely exacerbate psychotic symptoms."
+  },
+  {
+    "rxcui": "120",
+    "condition": "ADHD",
+    "risk_level": "High Risk",
+    "description": "CNS stimulants used for ADHD combined with decongestants can cause severe tachycardia and hypertension."
+  },
+  {
+    "rxcui": "97919417",
+    "condition": "ADHD",
+    "risk_level": "High Risk",
+    "description": "CNS stimulants used for ADHD combined with decongestants can cause severe tachycardia and hypertension."
+  },
+  {
+    "rxcui": "36056434",
+    "condition": "ADHD",
+    "risk_level": "High Risk",
+    "description": "CNS stimulants used for ADHD combined with decongestants can cause severe tachycardia and hypertension."
+  },
+  {
+    "rxcui": "1609",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "704",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "274766",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "14508986",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "47286298",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "11394815",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "21346287",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "29789208",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "96627182",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "81748075",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "98708658",
+    "condition": "Glaucoma",
+    "risk_level": "Contraindicated",
+    "description": "Anticholinergics cause pupillary dilation, increasing intraocular pressure and risking acute angle-closure glaucoma attacks."
+  },
+  {
+    "rxcui": "120",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Sympathomimetics can cause mydriasis and precipitate angle-closure glaucoma."
+  },
+  {
+    "rxcui": "13598227",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Sympathomimetics can cause mydriasis and precipitate angle-closure glaucoma."
+  },
+  {
+    "rxcui": "97919417",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Sympathomimetics can cause mydriasis and precipitate angle-closure glaucoma."
+  },
+  {
+    "rxcui": "36056434",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Sympathomimetics can cause mydriasis and precipitate angle-closure glaucoma."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "19868",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "283553",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "607150",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "123123",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "706850",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "1514",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "40419",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "6902",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "3264",
+    "condition": "Glaucoma",
+    "risk_level": "High Risk",
+    "description": "Systemic or topical steroids can significantly raise intraocular pressure."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Inhibits platelet aggregation; severely increases the risk of fatal bleeding in bleeding disorders."
+  },
+  {
+    "rxcui": "11289",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Absolute contraindication in hemophilia unless specifically indicated under strict hematologist supervision."
+  },
+  {
+    "rxcui": "1114195",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Absolute contraindication in hemophilia unless specifically indicated under strict hematologist supervision."
+  },
+  {
+    "rxcui": "1364432",
+    "condition": "Hemophilia",
+    "risk_level": "Contraindicated",
+    "description": "Absolute contraindication in hemophilia unless specifically indicated under strict hematologist supervision."
+  },
+  {
+    "rxcui": "1191",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "7258",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "104444",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "4443",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "3355",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "5640",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "3356",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "4480",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "41493",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "10156",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "8640",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "62101818",
+    "condition": "Von Willebrand Disease",
+    "risk_level": "Contraindicated",
+    "description": "Severely exacerbates bleeding diathesis."
+  },
+  {
+    "rxcui": "285077",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Estrogen-containing contraceptives significantly increase hypercoagulability and risk of recurrent VTE/DVT."
+  },
+  {
+    "rxcui": "129291",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Estrogen-containing contraceptives significantly increase hypercoagulability and risk of recurrent VTE/DVT."
+  },
+  {
+    "rxcui": "11963453",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Estrogen-containing contraceptives significantly increase hypercoagulability and risk of recurrent VTE/DVT."
+  },
+  {
+    "rxcui": "14449051",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Estrogen-containing contraceptives significantly increase hypercoagulability and risk of recurrent VTE/DVT."
+  },
+  {
+    "rxcui": "54208902",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Estrogen-containing contraceptives significantly increase hypercoagulability and risk of recurrent VTE/DVT."
+  },
+  {
+    "rxcui": "43403741",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Increases the risk of thromboembolic events."
+  },
+  {
+    "rxcui": "66051133",
+    "condition": "Deep Vein Thrombosis (DVT)",
+    "risk_level": "Contraindicated",
+    "description": "Increases the risk of thromboembolic events."
+  },
+  {
+    "rxcui": "1609",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "5479",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "704",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "274766",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "14508986",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "47286298",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "11394815",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "21346287",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "29789208",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "96627182",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "81748075",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Decreases detrusor muscle contractility, precipitating acute urinary retention in BPH."
+  },
+  {
+    "rxcui": "120",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Stimulates alpha-receptors in the prostate, causing smooth muscle contraction and severe urinary retention."
+  },
+  {
+    "rxcui": "13598227",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Stimulates alpha-receptors in the prostate, causing smooth muscle contraction and severe urinary retention."
+  },
+  {
+    "rxcui": "97919417",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Stimulates alpha-receptors in the prostate, causing smooth muscle contraction and severe urinary retention."
+  },
+  {
+    "rxcui": "36056434",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Stimulates alpha-receptors in the prostate, causing smooth muscle contraction and severe urinary retention."
+  },
+  {
+    "rxcui": "14309850",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Stimulates alpha-receptors in the prostate, causing smooth muscle contraction and severe urinary retention."
+  },
+  {
+    "rxcui": "34490366",
+    "condition": "BPH (Enlarged Prostate)",
+    "risk_level": "Contraindicated",
+    "description": "Stimulates alpha-receptors in the prostate, causing smooth muscle contraction and severe urinary retention."
+  },
+  {
+    "rxcui": "79678894",
+    "condition": "Systemic Lupus Erythematosus (SLE)",
+    "risk_level": "High Risk",
+    "description": "Can cause drug-induced lupus erythematosus (DILE) or exacerbate existing SLE."
+  },
+  {
+    "rxcui": "11740505",
+    "condition": "Systemic Lupus Erythematosus (SLE)",
+    "risk_level": "High Risk",
+    "description": "Can cause drug-induced lupus erythematosus (DILE) or exacerbate existing SLE."
+  },
+  {
+    "rxcui": "2582",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "Contraindicated",
+    "description": "Carries a black box warning for precipitating severe exacerbations of muscle weakness, potentially leading to respiratory failure."
+  },
+  {
+    "rxcui": "82122",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "Contraindicated",
+    "description": "Carries a black box warning for precipitating severe exacerbations of muscle weakness, potentially leading to respiratory failure."
+  },
+  {
+    "rxcui": "2551",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "Contraindicated",
+    "description": "Carries a black box warning for precipitating severe exacerbations of muscle weakness, potentially leading to respiratory failure."
+  },
+  {
+    "rxcui": "139462",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "Contraindicated",
+    "description": "Carries a black box warning for precipitating severe exacerbations of muscle weakness, potentially leading to respiratory failure."
+  },
+  {
+    "rxcui": "18631",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "High Risk",
+    "description": "Can block neuromuscular transmission and worsen myasthenic crisis."
+  },
+  {
+    "rxcui": "21191",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "High Risk",
+    "description": "Can block neuromuscular transmission and worsen myasthenic crisis."
+  },
+  {
+    "rxcui": "6918",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "High Risk",
+    "description": "Can exacerbate muscle weakness."
+  },
+  {
+    "rxcui": "12843580",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "High Risk",
+    "description": "Can exacerbate muscle weakness."
+  },
+  {
+    "rxcui": "61617773",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "High Risk",
+    "description": "Can exacerbate muscle weakness."
+  },
+  {
+    "rxcui": "13046542",
+    "condition": "Myasthenia Gravis",
+    "risk_level": "High Risk",
+    "description": "Can exacerbate muscle weakness."
+  }
+]

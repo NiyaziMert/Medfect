@@ -1,0 +1,212 @@
+[
+  {
+    "drug_a_rxcui": "1191",
+    "drug_b_rxcui": "11289",
+    "severity": "Major",
+    "mechanism": "Concomitant use of Aspirin and Warfarin increases the risk of bleeding. Aspirin inhibits platelet aggregation and may damage gastric mucosa, synergizing with Warfarin's anticoagulant effect.",
+    "source": "DDInter 2.0 / RxNorm"
+  },
+  {
+    "drug_a_rxcui": "7258",
+    "drug_b_rxcui": "11289",
+    "severity": "Major",
+    "mechanism": "NSAIDs displace Warfarin from protein binding sites and inhibit platelets, severely increasing risk of gastrointestinal bleeding.",
+    "source": "DDInter 2.0 / FDA FAERS"
+  },
+  {
+    "drug_a_rxcui": "104444",
+    "drug_b_rxcui": "11289",
+    "severity": "Major",
+    "mechanism": "Concomitant NSAID administration with oral anticoagulants exponentially increases the risk of upper GI bleeding due to impaired hemostasis.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "3355",
+    "drug_b_rxcui": "11289",
+    "severity": "Major",
+    "mechanism": "Diclofenac increases Warfarin's bleeding hazard via pharmacodynamic synergy and risk of mucosal erosion.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "21183",
+    "drug_b_rxcui": "11289",
+    "severity": "Major",
+    "mechanism": "Amoxicillin/Clavulanate alters gut flora, decreasing Vitamin K synthesis, which enhances Warfarin's anticoagulant effect, raising bleeding risk.",
+    "source": "DDInter 2.0 / Clinical Guidelines"
+  },
+  {
+    "drug_a_rxcui": "32937",
+    "drug_b_rxcui": "258326",
+    "severity": "Major",
+    "mechanism": "Combination enhances serotonergic activity. Risk of Serotonin Syndrome, characterized by mental status changes, autonomic instability, and neuromuscular hyperactivity.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "321961",
+    "drug_b_rxcui": "258326",
+    "severity": "Major",
+    "mechanism": "Additive serotonergic effects. May trigger severe Serotonin Syndrome.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "32937",
+    "drug_b_rxcui": "36437",
+    "severity": "Major",
+    "mechanism": "Co-administration of multiple SSRIs increases drug levels and can cause toxic accumulation leading to Serotonin Syndrome.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "32968",
+    "drug_b_rxcui": "283381",
+    "severity": "Moderate",
+    "mechanism": "Esomeprazole is a competitive CYP2C19 inhibitor. It decreases the activation of Clopidogrel, potentially reducing its antiplatelet efficacy and increasing risk of ischemic events.",
+    "source": "FDA Safety Communication / DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "6918",
+    "drug_b_rxcui": "75628",
+    "severity": "Moderate",
+    "mechanism": "Co-administration of two beta-blockers leads to additive pharmacodynamic effects, increasing risk of profound bradycardia, hypotension, and conduction abnormalities.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "35296",
+    "drug_b_rxcui": "6809",
+    "severity": "Moderate",
+    "mechanism": "ACE inhibitors may increase insulin sensitivity and enhance hypoglycemic effects of metformin. Monitor blood glucose.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "2582",
+    "drug_b_rxcui": "6809",
+    "severity": "Moderate",
+    "mechanism": "Ciprofloxacin may increase Metformin plasma levels, increasing the risk of gastrointestinal toxicity and rare lactic acidosis.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "1191",
+    "drug_b_rxcui": "104444",
+    "severity": "Moderate",
+    "mechanism": "Dexketoprofen may block Aspirin access to the COX-1 binding site, reducing Aspirin's cardioprotective/antiplatelet effect.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "10689",
+    "drug_b_rxcui": "321961",
+    "severity": "Major",
+    "mechanism": "Concomitant use of Tramadol and SSRIs increases the risk of Serotonin Syndrome and significantly lowers the seizure threshold.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "10689",
+    "drug_b_rxcui": "4493",
+    "severity": "Major",
+    "mechanism": "Fluoxetine inhibits CYP2D6, blocking the metabolism of Tramadol to its active analgesic compound, reducing efficacy while increasing serotonin toxicity risk.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "10689",
+    "drug_b_rxcui": "187832",
+    "severity": "Major",
+    "mechanism": "Co-administration of opioids and gabapentinoids increases the risk of severe central nervous system depression, respiratory depression, and profound sedation.",
+    "source": "FDA Boxed Warning"
+  },
+  {
+    "drug_a_rxcui": "2002",
+    "drug_b_rxcui": "11289",
+    "severity": "Major",
+    "mechanism": "Carbamazepine induces CYP3A4 metabolism, accelerating Warfarin clearance. This reduces the international normalized ratio (INR) and increases risk of clotting/thrombosis.",
+    "source": "DDInter 2.0 / FDA"
+  },
+  {
+    "drug_a_rxcui": "2002",
+    "drug_b_rxcui": "285077",
+    "severity": "Major",
+    "mechanism": "Carbamazepine increases hepatic metabolism of estrogens/progestins, significantly reducing oral contraceptive efficacy and leading to breakthrough bleeding or unplanned pregnancy.",
+    "source": "DDInter 2.0 / Clinical Guidelines"
+  },
+  {
+    "drug_a_rxcui": "321961",
+    "drug_b_rxcui": "18631",
+    "severity": "Major",
+    "mechanism": "Combination of Escitalopram and Azithromycin increases the risk of additive QT interval prolongation, which can trigger Torsades de Pointes or ventricular arrhythmias.",
+    "source": "CredibleMeds / FDA Warning"
+  },
+  {
+    "drug_a_rxcui": "3407",
+    "drug_b_rxcui": "703",
+    "severity": "Major",
+    "mechanism": "Amiodarone inhibits renal/biliary clearance of Digoxin, increasing its plasma concentration by 70-100% and raising danger of fatal digoxin toxicity.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "11170",
+    "drug_b_rxcui": "6918",
+    "severity": "Major",
+    "mechanism": "Co-administration of Verapamil and Metoprolol causes severe additive negative inotropic and chronotropic effects, posing severe risk of heart block or cardiac arrest.",
+    "source": "Clinical Guidelines / DrugBank"
+  },
+  {
+    "drug_a_rxcui": "11289",
+    "drug_b_rxcui": "1114195",
+    "severity": "Major",
+    "mechanism": "Combining oral anticoagulants (Warfarin) with direct oral anticoagulants (Rivaroxaban) leads to excessive anticoagulation and a critical danger of major hemorrhage.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "596",
+    "drug_b_rxcui": "3322",
+    "severity": "Moderate",
+    "mechanism": "Combining two benzodiazepines increases the risk of additive central nervous system depression, ataxia, and respiratory depression.",
+    "source": "Clinical Practice"
+  },
+  {
+    "drug_a_rxcui": "3002",
+    "drug_b_rxcui": "83367",
+    "severity": "Major",
+    "mechanism": "Cyclosporine inhibits CYP3A4 and OATP1B1, substantially increasing Atorvastatin levels, which increases the hazard of rhabdomyolysis and myopathy.",
+    "source": "DrugBank"
+  },
+  {
+    "drug_a_rxcui": "3002",
+    "drug_b_rxcui": "42312",
+    "severity": "Major",
+    "mechanism": "Concomitant use of Cyclosporine and Tacrolimus is contraindicated due to additive nephrotoxicity and risk of calcineurin inhibitor-induced renal injury.",
+    "source": "FDA Safety Labeling"
+  },
+  {
+    "drug_a_rxcui": "6851",
+    "drug_b_rxcui": "7258",
+    "severity": "Major",
+    "mechanism": "Naproxen inhibits renal excretion of Methotrexate, potentially causing fatal bone marrow suppression and gastrointestinal toxicity.",
+    "source": "DrugBank"
+  },
+  {
+    "drug_a_rxcui": "5553",
+    "drug_b_rxcui": "321961",
+    "severity": "Major",
+    "mechanism": "Co-administration increases the risk of QT interval prolongation and ventricular arrhythmias.",
+    "source": "CredibleMeds"
+  },
+  {
+    "drug_a_rxcui": "2593",
+    "drug_b_rxcui": "2002",
+    "severity": "Major",
+    "mechanism": "Carbamazepine increases the risk of Clozapine-induced agranulocytosis. Avoid concomitant use.",
+    "source": "FDA Warning"
+  },
+  {
+    "drug_a_rxcui": "10237",
+    "drug_b_rxcui": "321961",
+    "severity": "Major",
+    "mechanism": "Sumatriptan combined with SSRIs increases the risk of Serotonin Syndrome.",
+    "source": "DDInter 2.0"
+  },
+  {
+    "drug_a_rxcui": "52243",
+    "drug_b_rxcui": "35296",
+    "severity": "Major",
+    "mechanism": "Dual renin-angiotensin-aldosterone system blockade increases risk of severe hyperkalemia and acute kidney injury.",
+    "source": "Clinical Guidelines"
+  }
+]
